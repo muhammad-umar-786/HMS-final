@@ -7,7 +7,7 @@ namespace HMS
 {
     public partial class Checkout : Form
     {
-        // Constructor
+        // Constructor Added
         public Checkout()
         {
             InitializeComponent();
